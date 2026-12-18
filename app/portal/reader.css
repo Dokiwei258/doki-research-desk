@@ -1,0 +1,107 @@
+/* Beijing display and reading room, scoped to the desk shadow root. */
+.dashboard .hero{align-items:center}
+.hero .timeBlock{display:flex;align-items:center;background:rgba(246,250,255,.86);backdrop-filter:blur(20px);border-radius:20px;overflow:hidden;flex:none}
+.hero .timeBlock button{border-radius:0;background:none;backdrop-filter:none;padding:13px 22px}
+.hero .timeBlock button:hover{background:#fff8}
+.hero .timeBlock .bjClock{position:relative}
+.bjClock:before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:1px;background:#27436b21}
+.bjClock small{display:flex;align-items:center;gap:6px}
+.bjClock small:before{content:"";width:6px;height:6px;border-radius:50%;background:#d99d4b}
+.bjClock.synced small:before{background:#279576}
+.bjClock time{font-variant-numeric:tabular-nums;display:block;font-size:clamp(26px,2.8vw,37px);line-height:1.3;letter-spacing:.4px;margin-top:4px;font-weight:590}
+.shortcut .news{background:#1e8cae}
+.dashboard .shortcut{overflow:hidden}
+.reader{display:flex;flex-direction:column;gap:15px;overflow-wrap:anywhere}
+.reader .stack{gap:14px}
+.reader .composer{background:#f4f7fb;padding:18px;border-radius:18px;gap:12px;border:1px solid #e6ecf5}
+.reader .composer textarea{padding:13px 15px;min-height:100px;line-height:1.75;background:white;border-color:#d7e2ef;font-size:15px}
+.reader .composer textarea:focus{border-color:#6e9de6;box-shadow:0 0 0 3px #dfebfc}
+.reader .chips,.reader .exportRow{display:flex;flex-wrap:wrap;gap:7px}
+.reader .chips button{font-size:12px;line-height:1.4;color:#4f6a8a;border-radius:19px;padding:5px 11px;background:#e7edf6}
+.reader .chips button:hover{background:#dce8fa}
+.reader .scope button{font-size:13px;border:1px solid #d7e0eb;background:white;padding:7px 14px}
+.reader .scope button[aria-pressed=true]{color:#1156ba;border-color:#a9cafd;background:#e2eeff;font-weight:600}
+.reader .newsOptions,.reader .newsAction,.reader .storyNav{flex-wrap:wrap}
+.reader .newsOptions select,.reader .newsAction select{min-height:35px;border-radius:9px;background:white;border:1px solid var(--line);font-size:13px;padding:6px 8px}
+.reader .newsAction select{flex:0 1 285px;max-width:100%}
+.reader .newsAction .solid{padding:10px 22px;font-size:14px}
+.reader .newsAction{border-top:1px solid var(--line);padding-top:12px}
+.reader .newsAction small{white-space:nowrap;flex-shrink:0}
+.reader .newsProgress button{width:100%}
+.reader .historyHead{margin-top:7px}
+.reader .historyHead input{max-width:225px;padding:8px 13px;font-size:13px}
+.reader .recent{gap:0}
+.reader .newsEntry{padding:13px 12px;text-align:left;display:flex;justify-content:space-between;white-space:normal;border-bottom:1px solid var(--line);border-radius:0;gap:12px}
+.reader .newsEntry:hover{background:#f4f8fd;border-radius:12px}
+.reader .caption strong{font-size:15px;line-height:1.6}
+.reader .arrow{font-size:22px;color:#7594b5}
+.reader .storyNav{gap:4px;margin-top:-9px}
+.reader .storyNav button{padding:5px 7px}
+.reader .newsHeadline{display:grid;gap:6px}
+.reader .newsHeadline h2{font-size:24px;line-height:1.45}
+.reader summary{color:#526c89;font-size:13px;cursor:pointer}
+.reader details p{font-size:13px;color:#4e667d;line-height:1.75;padding:10px 0 0;white-space:pre-wrap}
+.reader .exportRow button{font-size:12px;padding:6px 12px}
+.reader .lead{padding:18px 21px;border-radius:16px;background:#f0f6ff;line-height:1.9}
+.reader .lead strong,.reader .openArticle{color:#155eb9}
+.reader .lead p{font-size:15px;line-height:1.95;white-space:pre-wrap;margin:7px 0 12px}
+.reader .citation{color:#1163ce;display:inline;padding:0 2px;font-size:.85em;font-weight:600;vertical-align:baseline}
+.reader .sourceCard{padding:15px 17px;border-radius:15px;border:1px solid #dde6ef;display:grid;gap:8px;scroll-margin:18px}
+.reader .ref{display:grid;place-items:center;border-radius:7px;min-width:24px;height:24px;background:#e7f0ff;color:#185cb5}
+.reader .sourceTitle{display:block;padding:0;white-space:normal;font-size:16px;font-weight:610;line-height:1.6}
+.reader a:hover{color:#175fb6;background:transparent;text-decoration:underline}
+.reader .sourceCard p{line-height:1.85}
+.reader .openArticle,.reader .savePhoto{padding:0}
+.reader .photoStrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}
+.reader .photo{background:#f3f6fa;border-radius:14px;overflow:hidden}
+.reader .photoLink{display:block;padding:0;border-radius:0}
+.reader .photo img{display:block;width:100%;height:200px;object-fit:contain;background:#e7edf5}
+.reader .credit{padding:8px 12px 11px}
+.reader .credit>a{display:block;padding:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reader .savePhoto{font-size:12px;color:#1261c7}
+.reader .infoError{padding:14px;border-radius:14px;background:#fff4e9;color:#8d5122}
+.reader .searching{display:flex;gap:12px;align-items:center;padding:17px;border-radius:14px;background:#eff6fe}
+.reader .pulse{width:17px;height:17px;border:2px solid #b2cef7;border-top-color:#1668d8;border-radius:50%;animation:turn 1s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(max-width:1120px) and (min-width:1001px){
+ .dashboard .shortcut{gap:9px;padding:15px 11px}
+ .dashboard .shortcut .glyph{width:35px;height:35px}
+ .dashboard .shortcut strong{font-size:14px}
+}
+@media(max-width:850px){
+ .dashboard .shortcuts .shortcut{flex-direction:row;text-align:left;gap:9px;padding:13px}
+ .hero .timeBlock button{padding:11px 14px}
+}
+@media(max-width:680px){
+ .dashboard .hero{flex-wrap:wrap;gap:9px}
+ .hero .timeBlock{width:100%;justify-content:space-around;border-radius:16px}
+ .hero .timeBlock button{padding:10px 12px;flex:auto;text-align:center}
+ .hero .timeBlock .bjClock small{justify-content:center}
+ .hero .timeBlock .bjClock time{font-size:22px}
+ .hero .focus{width:100%;display:flex;align-items:center;gap:12px;border-radius:13px}
+ .hero .focus small{flex:none}
+ .hero .focus strong{margin:0}
+ .dashboard .shortcuts .shortcut{padding:11px 9px;gap:8px}
+ .reader .composer{padding:12px;gap:10px}
+ .reader .newsAction .grow,.reader .newsOptions .grow{display:none}
+ .reader .newsOptions .scope{width:100%}
+ .reader .newsAction select{flex:1}
+ .reader .newsAction .solid{width:100%}
+ .reader .newsHeadline h2{font-size:20px}
+ .reader .lead{padding:14px}
+ .reader .chips button{padding:6px 9px}
+ .reader .sourceCard{padding:12px}
+ .reader .photoStrip{grid-template-columns:1fr}
+ .reader .historyHead input{max-width:55%}
+ .panel .rail{padding-inline:6px}
+ .panel .rail button{min-width:44px;flex:1;font-size:11px;overflow:visible}
+ .panel .rail button[data-module=settings],.panel .rail button[data-module=reports]{flex:1.35}
+}
+@media(max-width:440px){
+ .dashboard .shortcuts .shortcut{padding:10px 3px;flex-direction:column;gap:4px;text-align:center}
+ .reader .storyNav button{font-size:12px}
+ .reader .storyNav .grow{display:none}
+ .hero .timeBlock button{padding-inline:6px}
+ .panel>.row .cloud{max-width:40%;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.reader .pulse{animation:none}}

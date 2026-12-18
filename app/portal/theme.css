@@ -1,0 +1,82 @@
+:root{--wallpaper:url("/portal/lake.svg")}
+body.home,body.wordDesk,body:not(.home):not(.wordDesk){
+  --accent:#1468d5;--soft:#e8f1ff;--ink:#1d2a40;--line:#dce3ed;
+  background:#d9e6f3 var(--wallpaper) center center / cover fixed no-repeat;
+  color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI",sans-serif;
+}
+body.home{min-height:100%;height:auto}
+.home .top,#appbar,.wTop,.wBar,.tools,footer{background:#ffffffed;border-color:#e1e6ee}
+.home .top{background:#ffffffba;backdrop-filter:blur(22px)}
+.home .top .inner{height:64px}
+.home .logotype{font-size:17px}
+.home .logotype svg rect{fill:#216cd6}
+.home .logotype svg{width:32px}
+.home .top button,.actions button,.home #sort,.home #search,#deskOpen,button.primary{border-radius:11px}
+.home .top .connect{color:#264664}
+.home .top button:hover{background:#ffffffcf}
+.home .inner{width:min(1190px,92vw)}
+.home main.inner{padding-bottom:60px}
+.home .heading{margin:23px 0 0;padding:23px 25px 21px;border-radius:24px 24px 0 0}
+.home .heading,.home .filters,#cards,.home .foot{
+  background:rgba(248,250,254,.91);backdrop-filter:blur(23px) saturate(115%);border:0
+}
+.home h1{font-size:23px;letter-spacing:0}
+.home h1 span,.filters .tabs button.on,.home .papertools .enter{color:#185cb5;background:#e1edff}
+.home .heading p,.home .foot{color:#52647d;margin-top:4px}
+.home .actions button{font-size:13px;padding:9px 14px;min-height:39px}
+.home .filters{margin:0;padding:0 25px 20px;gap:10px}
+.home .filters .tabs{background:#e2e7f0;border-radius:11px;padding:3px;gap:2px}
+.home .filters .tabs button{padding:6px 14px;font-size:13px;color:#415069;border-radius:9px}
+.home .filters .tabs button.on{background:white;color:#172c47;box-shadow:0 1px 4px #18355714}
+.home #search,.home #sort{border-color:#dde4ec;max-width:100%}
+.home #cards{padding:0 25px 8px;gap:18px;min-height:150px}
+.home .paper{border:1px solid #e1e6ee;border-radius:18px;box-shadow:none}
+.home .paper .thumb{background:#dce7f5}
+.home .paper:hover{border-color:#a8c2e7;box-shadow:0 4px 22px #294d7012}
+.home .paperhead a{color:#192b44}
+.home .paperbody .meta,.home .paperfoot,.home .cloudstate{color:#536680}
+.home .foot{margin-top:0;padding:16px 25px 20px;border-radius:0 0 24px 24px}
+.home #warnings{background:#fff4e4}
+button.primary:hover{background:#095abf}
+#deskOpen{color:#125bb9;background:#e7f0ff;flex:none;font-weight:600}
+#deskOpen.offline{color:#a84b16}
+#appbar,.wTop,.wActions{overflow-x:auto;scrollbar-width:thin}
+#appbar>*{flex-shrink:0}
+#appbar #projectTitle{flex-shrink:1}
+#outline,.wAside{background:#fbfdfff7}
+#center,#wCanvas{background:#f3f6fbdc}
+#reader,#wPreview{background:#e4ebf399}
+#editor .card,#paper{border-color:#dbe3ed;border-radius:14px;box-shadow:none}
+#editor .card:focus-within{border-color:#70a5ec}
+#nav .on{background:#e4edff}
+#split{background:#ced9e8}
+#modal{border-radius:19px}
+@media(max-width:820px){
+ .home .heading{padding:18px 15px 13px;gap:12px;margin-top:15px}
+ .home .actions{gap:7px}.home .actions button{padding-inline:8px}
+ .home .filters{padding:0 15px 16px}.home #cards{padding:0 15px 4px}
+ .home .foot{padding:14px 16px 18px;font-size:12px}
+ .home .top .inner{height:55px}.home .logotype{font-size:15px}
+ .home .filters .tabs button{padding:6px 9px;font-size:12px}
+ .wTop{overflow:visible}.wTop #deskOpen{font-size:12px;padding:6px}
+ .wTop .status{max-width:78px;text-overflow:ellipsis;overflow:hidden}
+ .wTop h1{max-width:none}
+}
+@media(max-width:470px){
+ .home .top .inner{gap:3px}.home .logotype svg{width:26px}.home .logotype{gap:5px}
+ .home .connect{max-width:105px}.home .filters .tabs button{padding:6px 4px}
+ .home .actions button{font-size:12px}.home #sort{width:102px}.home .actions .wordNew{gap:4px}
+ .home .papertools a,.home .papertools button{padding-inline:7px}
+ .home .top .inner #profiles{font-size:12px}
+ .wTop .status{display:none}
+}
+@media(max-width:360px){.home .top #host{max-width:80px}.home .filters .tabs button{padding-inline:2px}}
+
+
+.home .top .logotype{white-space:nowrap;flex-shrink:0}
+@media(max-width:530px){
+ .home .top .inner .logotype{font-size:14px}
+ .home .top .inner .connect{max-width:89px;font-size:11px;padding-inline:4px}
+ .home .top .inner #profiles{padding-inline:5px}
+}
+@media(max-width:355px){.home .top .logotype svg{display:none}}

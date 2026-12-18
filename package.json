@@ -1,0 +1,12 @@
+{
+  "name": "doki-research-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Optional local adapters for Doki Research Desk",
+  "license": "AGPL-3.0-only",
+  "engines": {"node": ">=22"},
+  "dependencies": {
+    "@openai/codex-sdk": "0.177.1",
+    "@deepseek-ai/dsh": "0.3.0-rc.3"
+  }
+}

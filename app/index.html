@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科研工作台</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/common.css"><link rel="stylesheet" href="/external.css"><script src="/shared.js" defer></script><script src="/external.js" defer></script><link rel="stylesheet" href="/figure-tools.css"><script src="/figure-tools.js" defer></script><script src="/data.js" defer></script><script src="/parser.js" defer></script><script src="/comparison.js" defer></script><script src="/studio-tools.js" defer></script><script src="/app.js" defer></script><link rel="stylesheet" href="/portal/theme.css"><script type="module" src="/portal/main.js"></script></head>
+<body>
+<header id="appbar">
+<button id="navToggle" class="icon" title="切换目录" aria-label="切换目录">☰</button>
+<button id="library" title="保存并切换论文">‹ 我的论文</button><button id="deskOpen" aria-label="个人终端">个人终端</button><div class="brand" id="projectTitle"></div>
+<div id="saveBadge" class="status">读取中…</div>
+<div class="grow"></div>
+<button id="externalBtn" aria-label="外部改稿"><span>外部改稿</span><b></b></button><button id="dataBtn" title="研究数据与图表">数据</button><button id="backupBtn" title="Google 云端硬盘与本地备份">云备份</button><button id="syncBtn" title="跨设备写作与同步状态">跨设备</button><button id="saveBtn" title="Ctrl + S">保存</button><button id="compareBtn" title="按章节并排对照原稿与历史版本">对照</button><button id="historyBtn">版本</button>
+<button id="downloadBtn">导出⌄</button><button id="helpBtn" class="icon" title="使用说明">?</button>
+<label class="toggle" title="停止输入约 2 秒后编译"><input id="auto" type="checkbox" checked><i></i>自动编译</label>
+<button class="primary" id="compile" title="Ctrl + Enter">▶　编译</button>
+<button id="pdfToggle" title="显示或收起 PDF">预览</button>
+</header>
+<div id="alert" hidden></div>
+<main id="desk">
+<aside id="outline">
+<div class="search"><input id="search" placeholder="查找正文、图表、文献" type="search" aria-label="搜索全文"></div>
+<div class="tabs" id="navTabs"><button data-kind="sections" class="on">目录</button><button data-kind="figure">图</button><button data-kind="table">表</button><button data-kind="equation">公式</button></div>
+<nav id="nav"></nav>
+<div id="links"><span id="counts"></span></div>
+</aside>
+<section id="center">
+<div class="tools">
+<div class="tabs" id="mode"><button id="visual" class="on">分块编辑</button><button id="source">源码</button></div>
+<div class="grow"></div>
+<button id="aiBtn" title="使用主机 AI 修改选区、段落或本节">AI 改稿</button><button class="icon fmt" data-fmt="textbf" title="加粗选区"><b>B</b></button>
+<button class="icon fmt" data-fmt="emph" title="斜体选区"><em>I</em></button>
+<button class="icon fmt" data-fmt="math" title="行内公式">∑</button>
+<button id="citeBtn" class="mini" title="插入文献引用">文献</button>
+<button id="refBtn" class="mini" title="插入图、表、式或章节引用">交叉引用</button>
+<button class="icon" id="addBtn" title="插入段落、公式或小节">＋</button>
+</div>
+<div id="editor"><p class="empty">正在读取本地稿件…</p></div>
+<footer><span id="where">main.tex</span><div class="grow"></div><button id="prevSec" title="上一节">↑ 上一节</button><button id="nextSec" title="下一节">下一节 ↓</button></footer>
+</section>
+<div id="split" title="拖动调整预览宽度"></div>
+<section id="reader">
+<div id="comparing" hidden>
+<div class="tools"><strong>对照</strong><select id="baseline" aria-label="选择对照版本"></select><button id="refreshList" title="刷新版本列表">↻</button><button id="toPDF" class="secondary">PDF 预览</button><button id="closeCompare" class="icon" title="收起对照栏">×</button></div>
+<div id="diffbar"><div class="tabs"><button id="oldMode" class="on">旧稿</button><button id="diffMode">差异</button></div><label><input id="diffOnly" type="checkbox">只看变化</label><div class="grow"></div><button id="priorChange" title="上一处改动">↑</button><button id="nextChange" title="下一处改动">↓</button></div>
+<div id="oldBlocks" tabindex="0"></div>
+</div>
+<div class="tools">
+<button id="pageUp" class="icon" title="上一页">‹</button><input id="page" type="number" min="1" value="1" aria-label="页码"><span id="maxPage">/ —</span><button id="pageDown" class="icon" title="下一页">›</button>
+<div class="grow"></div><button class="icon" id="minus">−</button><button id="zoom" title="恢复适合宽度">100%</button><button class="icon" id="plus">＋</button>
+<button class="mini" id="follow" title="编辑时定位到 PDF">跟随</button><a id="pop" class="icon" href="api/pdf" title="在新标签页打开 PDF" target="_blank">↗</a><button class="icon" id="closepdf" title="关闭预览">×</button>
+</div>
+<div id="pages"></div>
+<footer><button id="buildState" title="打开编译日志">准备编译</button><div class="grow"></div><a href="api/pdf?save=1" id="savePDF">下载 PDF ↓</a></footer>
+</section>
+</main>
+<dialog id="modal"><header><h2 id="modalTitle"></h2><button id="close" class="icon">×</button></header><div id="modalBody"></div></dialog>
+<div id="toast" hidden></div>
+</body></html>

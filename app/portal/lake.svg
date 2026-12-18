@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2=".18" y2="1">
+  <stop stop-color="#afcdf2"/><stop offset=".36" stop-color="#e3edfb"/><stop offset=".56" stop-color="#ffdfc7"/><stop offset=".65" stop-color="#fff0dc"/><stop offset="1" stop-color="#adcde1"/>
+ </linearGradient>
+ <linearGradient id="lake" x2=".04" y2="1"><stop stop-color="#f5e6dc"/><stop offset=".25" stop-color="#c6d9ed"/><stop offset="1" stop-color="#75acbe"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fffadc"/><stop offset=".4" stop-color="#ffe1b6" stop-opacity=".74"/><stop offset="1" stop-color="#ffdbad" stop-opacity="0"/></radialGradient>
+ <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#768eae"/><stop offset="1" stop-color="#dcdfec"/></linearGradient>
+ <linearGradient id="rock" x2=".2" y2="1"><stop stop-color="#2e5969"/><stop offset="1" stop-color="#73a1ae"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <g id="ridge"><path d="M-20 545 85 473 156 460 204 409 238 429 363 273 388 284 413 240 469 309 488 306 531 341 567 332 634 410 703 421 813 510 865 482 925 510 998 476 1031 486 1138 410 1190 435 1238 419 1356 518 1472 482 1542 362 1581 340 1620 276 1642 294 1699 214 1750 274 1777 292 1816 280 1884 361 1940 341V741H-20Z" fill="url(#mist)"/>
+ <path fill="#f4f6ff" opacity=".78" d="m271 388 92-115 25 11 25-44 56 69 19-3 43 35 36-9 67 78-79-52-35 25-29-54-26 16-50-70-52 120 11-83-36 48-17-3zm1198 96 73-122 39-22 39-64 22 18 57-80 51 60 27 18 39-12 68 81-71-47-35 15-19-25-27 11-36-68-36 104-32-21-49 69 6-34z"/>
+ <path fill="#728caf" opacity=".55" d="m413 240 56 69 19-3 43 35 36-9 67 78 69 11 110 89-166-38-111 8-87-106zm1286-26 51 60 27 18 39-12 68 81 56-20v232l-87-94-98-51z"/>
+ </g>
+ <g id="pine"><path d="M0 0-7 18-3 16-11 30-6 29-16 48-9 46-20 65-2 60V79H2V60L18 64 10 47 16 49 6 29 11 31 3 16 7 18Z"/></g>
+ <g id="pines"><use href="#pine" x="20" y="16"/><use href="#pine" x="45" y="8"/><use href="#pine" x="72" y="24"/><use href="#pine" x="85"/><use href="#pine" x="105" y="21"/><use href="#pine" x="130" y="14"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1920v1200H0z"/>
+<circle cx="1123" cy="327" r="530" fill="url(#glow)"/><circle cx="1123" cy="327" r="75" fill="#fff9e6"/>
+<g fill="none" stroke="#687e97" stroke-width="3" stroke-linecap="round"><path d="M880 245q16-4 25 8 8-14 22-15m-86-20q10-2 17 6 6-9 15-11m64 68q8-1 14 6 4-9 13-9"/></g>
+<use href="#ridge" opacity=".78"/>
+<path fill="#8ca9c2" d="M0 350Q106 409 299 466T698 639Q808 655 914 706H0ZM1920 365Q1670 457 1590 523Q1400 537 1230 653L962 722H1920Z"/>
+<path fill="#d8e2eb" opacity=".85" filter="url(#blur)" d="M0 621Q320 608 694 645T1547 621T1920 555V752H0Z"/>
+<path fill="url(#lake)" d="M0 701H1920V1200H0Z"/>
+<use href="#ridge" transform="translate(0 1402) scale(1 -1)" filter="url(#blur)" opacity=".28"/>
+<ellipse cx="1123" cy="880" rx="210" ry="354" fill="url(#glow)" opacity=".63"/>
+<path fill="#6086a2" d="M0 486q198 35 270 129 220 30 440 91L0 735ZM1920 479q-213 83-339 145-66 11-357 82l696 12Z"/>
+<path fill="#f8f5ee" opacity=".6" d="M0 747l981-15-645 14 1018 4-600 8zm1341 73 579-15v12l-236 3zm-606 76 347-10 118 5zm-51 142 704-6-316 11zm128-72 414-6-166 8zm-527-131 365-8-192 10z"/>
+<g fill="url(#rock)"><path d="M0 582Q153 666 257 741L485 794 0 804ZM1920 517q-93 72-143 148-96 55-186 66l-84 27 413 16Z"/></g>
+<g fill="#396c78"><use href="#pines" transform="translate(0 567) rotate(26) scale(1.5)"/><use href="#pines" transform="translate(1920 521) rotate(-20) scale(-1.7 1.7)"/></g>
+<path fill="#2e596a" d="M0 887q119 17 199 96l293 79 106 65 319 73H0ZM1920 907q-119 87-259 116l-195 95-298 82h752Z"/>
+<g fill="#295265"><use href="#pines" transform="translate(-40 597) rotate(7) scale(5.9)"/><use href="#pines" transform="translate(1927 678) scale(-4.3 4.3)"/><use href="#pines" transform="translate(1540 939) scale(2.2)"/></g>
+<path fill="#1d4154" d="M0 940q352 136 825 260H0ZM1920 971q-296 174-615 229h615Z"/>
+</svg>

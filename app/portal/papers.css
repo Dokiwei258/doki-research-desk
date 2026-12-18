@@ -1,0 +1,66 @@
+.shortcut .papers{background:#475ac4}
+.panel .rail button[data-module=papers] .glyph {color:#4b5fc7}
+@media(min-width:1001px){
+ .dashboard .shortcuts{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+ .dashboard .shortcuts .shortcut{padding:16px 11px;gap:10px}
+ .dashboard .shortcuts .glyph{height:36px;width:36px;border-radius:11px}
+ .dashboard .shortcuts .glyph svg{height:22px;width:22px}
+}
+@media(max-width:1000px){
+ .dashboard .shortcuts{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .panel .frame .rail button{min-width:36px;padding:4px 0}
+ .panel .frame .rail button[data-module=settings]{min-width:56px}
+ .panel .frame .rail button[data-module=reports]{min-width:46px}
+ .dashboard .shortcuts .shortcut{padding:12px 3px;flex-direction:column;text-align:center;gap:4px}
+}
+.papersView .paperOptions,.papersView .paperFilters{display:grid;align-items:center;grid-template-columns:minmax(100px,1fr) auto auto auto;gap:10px}
+.paperOptions select,.paperFilters select,.paperFilters input{font-size:13px;padding:8px 9px;border-radius:10px}
+.paperOptions select{background:white;border:1px solid #e2e7ef}
+.papersView .paperFilters{grid-template-columns:2fr 1fr .6fr .8fr;gap:7px}
+.paperList{display:grid;gap:12px}
+.paperList>.soft,.paperList>small{text-align:center;padding:14px}
+.paperItem{padding:13px 16px 15px;border-radius:16px;border:1px solid #dfe6f0;transition:border-color .15s}
+.paperItem:hover{border-color:#afc6e8;background:#fafdff}
+.paperItem .paperEntry,.paperItem .paperEntry:hover{display:grid;justify-content:stretch;gap:6px;padding:6px 0 0;text-align:left;white-space:normal;width:100%;line-height:1.65;background:none;overflow-wrap:anywhere}
+.paperEntry strong{font-size:16px;line-height:1.45;font-weight:600}
+.paperEntry p{color:#415976;line-height:1.75}
+.paperEntry small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.paperMeta .topicLabel{color:#3e50a5;font-size:12px;background:#edf0fd;padding:4px 9px;border-radius:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:50%}
+.paperMeta small,.paperMeta .paperStar{flex:none}
+.paperMeta .paperStar{padding:0 4px;color:#607797;font-size:21px}
+.paperMeta .starred{color:#c27612}
+.reader .paperMeta .solid{padding:5px 10px;border-radius:9px;background:#e4f3ee;color:#12654d;font-weight:500;font-size:12px}
+.reader .paperMeta .solid:hover{background:#daeee8;text-decoration:none}
+.paperStatus,.jobInfo{display:grid;gap:7px}
+.jobInfo{padding:12px 16px;border-radius:15px;background:#f1f5fb;line-height:1.7}
+.jobInfo>.soft{justify-self:start;padding:5px 10px}
+.sheet.paperDialog{width:min(700px,94vw);max-height:90dvh}
+.paperText h3{font-size:20px;line-height:1.45}
+.paperText .authors,.paperText details{font-size:13px;color:#49607e;line-height:1.7}
+.paperText details p{white-space:pre-wrap;margin-top:8px}
+.paperText .paperReason{padding:14px 16px;border-radius:15px;background:#eff4fc;line-height:1.8}
+.paperReason strong{color:#265aa7}
+.paperReason p{margin:5px 0}
+.paperFiles small{margin-top:7px}
+.paperFiles>a{padding:4px 0;font-size:12px;color:var(--blue)}
+.paperText small:empty{display:none}
+@media(max-width:700px){
+ .papersView .paperOptions{grid-template-columns:1fr auto}
+ .paperOptions .solid{padding-inline:7px}
+ .papersView .paperFilters{grid-template-columns:1fr .8fr 1fr}
+ .paperFilters input{grid-column:1/-1}
+ .paperItem{padding:11px 12px}
+ .paperEntry strong{font-size:15px}
+ .paperMeta .topicLabel{max-width:41%}
+ .papersView>.row button{padding:7px 9px}
+ .papersView .jobInfo{padding:10px}
+ .paperText h3{font-size:17px}
+}
+@media(max-width:375px){
+ .papersView .paperOptions{grid-template-columns:1fr}
+ .paperOptions .solid{width:100%}
+ .papersView .paperMeta{gap:4px}
+ .papersView>.row button{padding:6px}
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Word · 科研工作台</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/common.css"><link rel="stylesheet" href="/word.css">
+<link rel="stylesheet" href="/external.css"><script src="/shared.js" defer></script><script src="/external.js" defer></script><link rel="stylesheet" href="/figure-tools.css"><script src="/figure-tools.js" defer></script><script src="/data.js" defer></script><script src="/word.js" defer></script><link rel="stylesheet" href="/portal/theme.css"><script type="module" src="/portal/main.js"></script></head>
+<body class="wordDesk">
+<header class="wTop"><button id="back" title="保存并返回我的论文">‹ 我的论文</button><button id="deskOpen" aria-label="个人终端">个人终端</button><span class="wMark">W</span><h1 id="docTitle">正在打开…</h1><span class="status" id="saveState" role="status">连接主机</span><div class="grow"></div>
+<div class="wActions"><button id="externalBtn" aria-label="外部改稿"><span>外部改稿</span><b></b></button><button id="backup">云备份</button><button id="history">版本对照</button><button id="data">数据</button><button id="ai">AI 改稿</button><button id="download" class="secondary">导出</button><button id="save" class="primary" title="Ctrl + S">保存</button></div></header>
+<div class="wBar"><button id="outlineSwitch" title="显示或隐藏大纲" aria-label="大纲"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M7 3v14M10 7h5m-5 3h5"/></svg></button>
+<div class="wRoll"><select id="styleSelect" aria-label="段落样式"></select><i></i>
+<button id="bold" class="wFont" title="加粗所选文字" aria-label="加粗"><b>B</b></button><button id="italic" class="wFont" title="倾斜所选文字" aria-label="斜体"><em>I</em></button><button id="underline" class="wFont" title="为所选文字加下划线" aria-label="下划线"><u>U</u></button>
+<button id="plain" title="清除所选文字的粗体、斜体和下划线">清格式</button><select id="alignSelect" aria-label="段落对齐"><option value="left">左对齐</option><option value="center">居中</option><option value="right">右对齐</option><option value="both">两端对齐</option></select>
+<i></i><button id="insert">＋ 段落</button><button id="table">表格</button><button id="image">图片</button><button id="remove">删段</button><i></i><button id="replace">查找替换</button><button id="desktop" hidden>本机 WPS ↗</button><button id="network">跨端写作</button></div>
+<button id="previewSwitch">WPS 预览</button></div>
+<div id="warn" role="alert" hidden></div>
+<main id="wMain">
+<aside class="wAside"><div class="wOutlineTop"><strong>文档大纲</strong><button id="outlineClose" title="收起大纲">×</button></div>
+<input id="find" type="search" placeholder="搜索正文或表格" aria-label="搜索正文或表格"><nav id="wList"></nav><div class="wMeta" id="stats"></div></aside>
+<section id="wCanvas"><div class="wHeading"><span>正文编辑</span><span id="wDetail"></span></div><div id="paper"></div><button id="moreText">＋ 在文末添加段落</button></section>
+<section id="wPreview"><div class="wPreviewTop"><strong>WPS 排版</strong><span class="grow"></span><button id="minus" aria-label="缩小预览">−</button><button id="scale" title="恢复适合宽度">100%</button><button id="plus" aria-label="放大预览">＋</button><button id="refresh">刷新</button><button id="closePreview" aria-label="关闭预览">×</button></div>
+<div id="wProof"><p class="empty">等待主机排版…</p></div><div id="wPreviewFoot"><span id="wPage"></span><label><input type="checkbox" checked id="auto"> 自动排版</label></div></section>
+</main>
+<footer><span id="pos"></span><span class="grow"></span><span class="wide">选中普通段落中的文字可修改格式　·　</span><span id="wStatus"></span><button id="help">使用帮助</button></footer>
+<dialog id="modal"><header><h2 id="modalTitle"></h2><button id="close" aria-label="关闭">×</button></header><div id="modalBody"></div></dialog><div id="toast" hidden></div>
+</body></html>

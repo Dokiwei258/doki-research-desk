@@ -1,0 +1,38 @@
+#modal.shared:has(.plotPanel){width:min(1120px,96vw)}
+.plotPanel{font-size:14px;overflow-wrap:anywhere}
+.plotHead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.plotHead strong{color:var(--accent)}
+.plotHead span,.plotNote,.plotHint,.plotStatus{color:#526970;line-height:1.6;font-size:13px}
+.plotHint{display:block;text-align:center;margin:6px auto}
+.plotGrid,.plotCompare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin:14px 0;align-items:start}
+.plotGrid.scriptOnly,.plotCompare.large{grid-template-columns:minmax(0,1fr)}
+.plotOriginal{align-self:center}
+.plotPhoto{position:relative;background:white;border-radius:8px;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.plotPhoto img{display:block;width:100%;height:auto;margin:0}
+.plotBox{position:absolute;outline:2px solid #158877;background:#17cc9424;pointer-events:none}
+.plotOriginal img{cursor:crosshair}
+.plotRight{min-width:0}
+.plotLabels{max-height:min(35vh,375px);overflow:auto;overscroll-behavior:contain}
+.plotPanel .row{margin:8px 0!important}
+.plotLabel{display:grid;grid-template-columns:19px minmax(80px,.92fr) minmax(85px,1.15fr) 42px;align-items:center;gap:6px;padding:8px 4px;border-top:1px solid var(--line)}
+.plotLabel[hidden]{display:none}
+#modalBody .plotLabel input[type=checkbox]{width:15px;height:15px;accent-color:var(--accent);margin:0}
+#modalBody .plotLabel input:not([type=checkbox]),#modalBody .plotRight input[type=search]{min-width:0;width:100%;font-size:13px;padding:8px}
+.plotLabel button{padding:5px 3px;font-size:12px}
+.plotOld{font-size:13px;cursor:pointer;white-space:pre-wrap}
+#modalBody .plotOld small{margin:0 0 3px;display:block;font-size:11px}
+.plotLabel.modified,.plotLabel:focus-within{background:#e7f6f1;border-radius:7px}
+.plotAI{display:grid;grid-template-columns:minmax(160px,1fr) auto;gap:12px;align-items:center}
+#modalBody .plotAI .plotTask{min-height:66px;width:100%;font:inherit;line-height:1.55;padding:10px;resize:vertical}
+.plotAI select{max-width:235px}
+.plotStatus{margin:8px 0;color:var(--accent);font-weight:600}
+.plotCompare strong{display:block;margin-bottom:9px}
+.plotDiff{display:grid;grid-template-columns:1fr 2fr 2fr;gap:12px;align-items:center;border-top:1px solid var(--line);padding:9px 0;white-space:pre-wrap}
+.plotDiff del{color:#a04835}.plotDiff ins{color:#067764;text-decoration:none;font-weight:600}
+.card[data-kind=figure] .inner .row{flex-wrap:wrap}
+@media(max-width:820px){
+ .plotGrid,.plotAI,.plotCompare{grid-template-columns:minmax(0,1fr);gap:9px}
+ .plotAI select{flex:1;min-width:120px}.plotLabel{grid-template-columns:18px minmax(64px,1fr) minmax(80px,1.25fr) 34px;gap:4px}
+ .plotLabel button{font-size:11px}.plotDiff{gap:6px}.plotLabels{max-height:35vh}
+}
+#modalBody .plotActions{position:sticky;bottom:-2px;z-index:3;background:rgba(255,255,255,.97);padding:10px 0 6px;border-top:1px solid var(--line);margin:8px 0 0!important}

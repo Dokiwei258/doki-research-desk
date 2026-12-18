@@ -1,0 +1,17 @@
+#externalBtn{display:flex;align-items:center;gap:4px;color:#285577;font-weight:600;padding:6px 8px}
+#externalBtn b:empty{display:none}#externalBtn b,.extCardLink b{background:#186e64;border-radius:10px;padding:1px 6px;font-size:11px;color:white}
+#externalBtn.hasReview,.extCardLink.hasReview{background:#e3f3ec;color:#0b645b}
+.extCardLink{color:#285577}.papertools a.extCardLink{padding:6px 5px}.papertools a.extCardLink b{margin-left:3px}
+#modal.externalModal{width:min(880px,96vw)}#modal.externalModal #modalBody{padding:18px 24px 5px}
+.extGuide{background:#f5f8fa;border-radius:9px;padding:15px 20px;margin-bottom:17px}
+#modalBody .extGuide h3{margin:0 0 7px}.extGuide p,.extFeed p,.extCheck{font-size:13px}.extGuide select{min-width:180px}
+.extTask,.extInstructions{width:100%;display:block;resize:vertical;line-height:1.7;padding:9px;font-size:13px}.extInstructions{margin-top:10px;color:#3f5765;font:13px/1.65 Consolas,'Microsoft YaHei UI',sans-serif}
+.extFeed{margin-bottom:20px}.extEmpty{padding:10px 0}#modalBody .extCard{width:100%;display:flex;align-items:center;gap:13px;white-space:normal;text-align:left;overflow-wrap:anywhere;border-top:1px solid #e0e7e9;border-radius:0;padding:14px 6px}.extCard strong,.extSummary strong{font-size:15px}.extSummary{overflow-wrap:anywhere}
+.extTag,.extIssues span{padding:3px 9px;border-radius:5px;font-size:12px;white-space:nowrap;background:#edf1f5;color:#556a79}.extTag.pending{background:#eaf2fb;color:#205692}.extTag.applied,.extCheck{background:#e8f5ef;color:#146357}.extIssues{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.extIssues span,.extTag.out,#modalBody .extWarn{background:#fff2db;color:#895113}
+.extCheck{padding:8px 13px;border-radius:6px}.extProof{font-weight:600;color:#145d91}.extPair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.extPair>div{min-width:0;background:#f5f8fa;border-radius:6px;padding:10px 13px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;font-family:Cambria,'Microsoft YaHei UI',serif;font-size:15px}
+#modalBody .extPair small{margin:0 0 7px;font:12px 'Microsoft YaHei UI',sans-serif}.extOld mark{background:#ffdcd7;color:#943c32}.extNew mark{background:#cbefdf;color:#0e584b}
+.extPlace{font-size:12px;padding:14px 0 7px;color:#496572;font-weight:600}.extDecision{position:sticky;bottom:-5px;background:white;border-top:1px solid #dae5e5;margin:18px -3px 0;padding:6px 3px;box-shadow:0 -10px 15px #fff9}
+#modalBody .extDecision p{color:#a7442b;font-size:13px;margin:4px 0}#modalBody .extDecision p:empty{display:none}.externalModal #modalBody>small:last-child{padding-bottom:15px}
+@media(max-width:1320px){#appbar #projectTitle{display:none}#appbar{gap:1px;padding-inline:8px}}
+@media(max-width:1050px){#externalBtn span{font-size:0}#externalBtn span:after{content:'外部';font-size:12px}#appbar #saveBadge{display:none}#appbar{overflow-x:auto;scrollbar-width:thin}}
+@media(max-width:630px){#modal.externalModal #modalBody{padding:13px 14px 5px}.extGuide{padding:12px}.extGuide select{min-width:108px;max-width:146px}.extPair{grid-template-columns:1fr}.extPair>div{font-size:14px}.extDecision{padding:3px}.extDecision button{padding-inline:9px}.wActions{overflow-x:auto;scrollbar-width:none}#externalBtn{padding:5px 4px}.papertools a,.papertools button{padding-inline:6px}.papertools .enter{font-size:12px}}

@@ -1,0 +1,85 @@
+/* Eight modules, four columns on small screens. */
+.dashboard .shortcut .phd{background:#126c80}
+@media(min-width:1001px){
+ .dashboard .shortcuts{grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+ .dashboard .shortcuts .shortcut{padding:15px 10px;gap:8px}
+ .dashboard .shortcuts .shortcut strong{font-size:14px}
+ .dashboard .shortcuts .shortcut .glyph{width:34px;height:34px;border-radius:11px}
+ .dashboard .shortcuts .shortcut .glyph svg{width:21px;height:21px}
+}
+@media(min-width:1001px) and (max-width:1140px){
+ .dashboard .shortcuts .shortcut{flex-direction:column;text-align:center;padding:11px 5px;gap:6px}
+}
+@media(max-width:680px){
+ .panel .frame .rail{display:grid;grid-template-columns:2fr 3fr 2fr 3.7fr 2fr 2fr 3fr 3.7fr;gap:1px;padding-inline:4px}
+ .panel .frame .rail button[data-module]{padding-inline:0;min-width:0;font-size:clamp(9px,2.65vw,12px)}
+}
+.phdView{display:grid;gap:18px;overflow-wrap:anywhere}
+.phdView .phdCloud{color:#1a766b;background:#eaf7f3;font-size:12px;padding:6px 10px;white-space:normal;max-width:55%}
+.phdView .phdCloud.waiting{color:#875125;background:#fff2df}
+.phdView .phdCloud svg{width:16px;height:16px}
+.phdView .phdStages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.phdStages .phdStage{position:relative;display:grid;justify-content:stretch;text-align:left;padding:13px 15px;border-radius:14px;border:1px solid #e0e8ee;gap:4px}
+.phdStage strong{font-size:15px;line-height:1.5}
+.phdStage small{font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.phdStage[aria-pressed=true]{background:#eaf6f7;border-color:#77b7c5;color:#095f72}
+.phdStage[aria-pressed=true] small{color:#37727f}
+.phdStage[aria-pressed=true]:after{content:"";position:absolute;background:#16859d;width:7px;height:7px;border-radius:50%;right:14px;top:20px}
+.phdView .phdHead{margin-top:3px}
+.phdHead .tabs{width:min(260px,60%)}
+.phdView .phdDrop{border:1px dashed #b3cadb;color:#225372;background:#f6f9fc;border-radius:14px;padding:19px 15px;gap:15px;white-space:normal;text-align:left}
+.phdView .phdDrop:hover,.phdView .phdDrop.over{background:#eaf3ff;border-color:#4388e6}
+.phdDrop .glyph{width:38px;height:38px;border-radius:12px;background:#e2edfb;color:#2368bf}
+.phdDropText small{margin-top:4px}
+.phdView .phdBody>small{font-weight:500}
+.phdBody>.row>input,.phdBody>.row>select{font-size:13px;padding:9px 10px}
+.phdList{display:grid;gap:8px}
+.phdList .phdEmpty{padding:22px 12px;text-align:center;color:#495c75}
+.phdEmpty small{margin-top:6px}
+.phdCard{display:flex;align-items:center;gap:8px;border:1px solid #e0e8ef;border-radius:15px;padding:9px}
+.phdCard .phdOpen{flex:1 1 auto;padding:6px;justify-content:start;text-align:left;white-space:normal;gap:12px}
+.phdCard .phdOpen:hover{background:#f2f7fc}
+.phdCard .phdLabel{flex:1}
+.phdLabel strong{display:block;font-size:14px;line-height:1.5}
+.phdLabel small{margin-top:2px}
+.phdLabel small+small{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.phdCard>.row{flex:none;gap:3px}
+.phdCard .phdHistory,.phdCard a,.phdCard .soft{font-size:12px;padding:7px 9px}
+.phdCard .phdHistory{color:var(--blue)}
+.phdBadge{display:grid;place-items:center;flex:none;width:43px;height:52px;border-radius:8px;background:#edf0f7;color:#4b6091;font-size:11px;letter-spacing:.2px}
+.phdBadge[data-type^=DOC]{background:#e5efff;color:#1954a9}
+.phdBadge[data-type^=XLS]{background:#e7f6ef;color:#19724a}
+.phdBadge[data-type^=PPT],.phdBadge[data-type=PDF]{background:#fff0e9;color:#ae4b2a}
+.phdBadge[data-type=ZIP]{background:#f3ecfc;color:#6e48b2}
+.sheet.phdSheet{width:min(608px,94vw);max-height:90dvh}
+.phdSheet .row>small{flex:1 1 180px}
+.phdSheet .phdQueue{display:grid;gap:6px;max-height:25dvh;overflow:auto}
+.phdQueue .row{background:#f3f6fa;padding:8px 12px;border-radius:9px}
+.phdQueue .row span{flex:1;font-size:13px}
+.phdSheet .phdQueue .row small{flex:0 1 auto;max-width:50%}
+.phdDetail p{white-space:pre-wrap;line-height:1.65}
+.phdDetail .phdWorkspace,.phdDetail .phdRevision{display:grid;gap:7px;background:#f3f6fb;padding:13px;border-radius:14px}
+.phdRevision.isCurrent{background:#eaf6f7}
+.phdRevision.isCurrent strong{color:#095f72}
+.phdDetail .row{gap:6px}
+@media(max-width:700px){
+ .phdView{gap:12px}
+ .phdView .phdBody{gap:11px}
+ .phdView .phdStages{gap:6px}
+ .phdStages .phdStage{padding:10px 7px;gap:3px;text-align:center;border-radius:11px}
+ .phdStage[aria-pressed=true]:after{display:none}
+ .phdStage strong{font-size:13px}
+ .phdStage small{font-size:clamp(9px,2.65vw,11px);letter-spacing:-.3px}
+ .phdView .phdDrop{padding:13px;gap:10px}
+ .phdHead .tabs{flex:1;width:auto}
+ .phdHead .grow{display:none}
+ .phdHead .solid{padding:8px 10px}
+ .phdCard{display:grid;gap:4px}
+ .phdCard>.row{justify-content:end}
+ .phdCard .phdOpen{padding:4px}
+ .phdCard .phdBadge{width:35px;height:44px;font-size:10px}
+ .phdView .phdCloud{max-width:51%;padding:6px 7px;font-size:11px}
+ .phdView h2{font-size:19px}
+ .phdBody>.row>input,.phdBody>.row>select{font-size:12px;padding:9px 6px}
+ .phdSheet .row>.field{flex:1 1 120px}
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>科研工作台 · 工作空间</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/common.css"><link rel="stylesheet" href="/library.css"><link rel="stylesheet" href="/external.css"><script src="/shared.js" defer></script><script src="/library.js" defer></script><link rel="stylesheet" href="/portal/theme.css"><script type="module" src="/portal/main.js"></script></head>
+<body class="home">
+<header class="top"><div class="inner"><div class="logotype"><svg viewBox="0 0 40 40" width="36" height="36" fill="none"><rect width="40" height="40" rx="11" fill="#115e58"/><path d="m8 15 12-6 12 6-12 6zM8 21l12 6 12-6M8 27l12 6 12-6" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></svg><span id="terminalName" style="max-width:clamp(112px,25vw,410px);white-space:nowrap;text-overflow:ellipsis;overflow:hidden">科研工作台</span></div><span class="divider"></span><span class="libraryTitle">工作空间</span><div class="grow"></div>
+<button id="host" class="connect">正在连接</button><button id="profiles">AI 设置</button><a href="/manual" target="_blank" class="help">使用说明 ↗</a></div></header>
+<main class="inner"><div id="personalHome"></div>
+<div class="heading"><div><h1>我的论文 <span id="number"></span></h1><p id="summary">正在读取主机上的工程…</p></div><div class="actions"><button id="recover">恢复备份</button><button class="secondary" id="import">↑　导入 ZIP</button><button class="wordNew" id="wordNew"><b>W</b> Word 文档</button><button class="primary" id="new">＋　新建 LaTeX</button></div></div>
+<div class="filters"><div class="tabs" id="filters"><button data-view="all" class="on">全部论文</button><button data-view="word">Word</button><button data-view="stars">已收藏</button><button data-view="archive">已归档</button></div><div class="grow"></div><input type="search" id="search" placeholder="搜索论文名称" aria-label="搜索论文名称"><select id="sort" aria-label="排序"><option value="modified">最近修改</option><option value="created">新建时间</option><option value="title">名称排序</option></select></div>
+<div id="warnings" hidden></div>
+<section id="cards"></section>
+<div class="foot"><span>论文在主机上保存和编译</span><span id="cloud"></span></div>
+</main>
+<dialog id="modal"><header><h2 id="modalTitle"></h2><button id="close" aria-label="关闭">×</button></header><div id="modalBody"></div></dialog><div id="toast" hidden></div></body></html>
